@@ -1,6 +1,6 @@
 # Hurricane Microseism Tracker
 
-Analyzing Gulf Coast hurricane microseisms using ObsPy seismic waveform and barometric pressure data from station **N4.735B (Kenedy, TX)** during **Hurricane Harvey (August 2017)**.
+Analyzing Gulf Coast hurricane microseisms using ObsPy seismic waveform and barometric pressure data from station **N4.735B (Kenedy, TX)** during **Hurricane Harvey (August 2017) and Hurricane Beryl (June-July 2024)**.
 
 ![Hurricane Harvey Microseism](assets/harvey_microseism.png)
 
