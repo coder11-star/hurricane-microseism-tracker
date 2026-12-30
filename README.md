@@ -10,13 +10,17 @@ Hurricanes physically shake the solid Earth. When strong winds generate collidin
 * **Top panel (Spectrogram):** Ground vibration intensity over 96 hours around landfall.
 * **Bottom panel (Barometric Pressure):** Local air pressure dropping as Hurricane Harvey's core passed closest to the station.
 
+### Hurricane Beryl (July 2024)
+![Hurricane Beryl Microseism & Pressure](assets/beryl_microseism.png)
+
 ## Data Source
-* Seismic (`LHZ`) & barometric (`LDM`) data accessed via **EarthScope (formerly IRIS)** FDSN web services using `ObsPy`.
+* Seismic (`LHZ`) & barometric (`LDM` for Harvey, `LDO` for Beryl) data accessed via **EarthScope (formerly IRIS)** FDSN web services using `ObsPy`.
 
 ## How to Run
 ```bash
 pip install -r requirements.txt
 python src/plot_harvey.py
+python src/plot_beryl.py
 ```
 
 ## What I Found
